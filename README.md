@@ -54,7 +54,7 @@ BLAST is an important bioinformatics tool used to identify similarities between 
 - UniProt protein information
 - Protein FASTA sequence
 - NCBI BLASTp search
-- BLAST alignment results
+  
 
 ---
 
